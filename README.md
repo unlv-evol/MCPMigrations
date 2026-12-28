@@ -1,5 +1,6 @@
 # Replication Package for "Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem"
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25730700.svg)](https://doi.org/10.5281/zenodo.25730700)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Code: MIT](https://img.shields.io/badge/code-MIT-green)
 ![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)
@@ -214,8 +215,22 @@ This package accompanies the paper:
 }
 ```
 
-`CITATION.cff` and `.zenodo.json` hold the citation metadata for the package
-itself, which is archived on Zenodo. The code (everything outside `data/`
+The package itself is archived on Zenodo at
+[doi:10.5281/zenodo.25730700](https://doi.org/10.5281/zenodo.25730700):
+
+```bibtex
+@software{ogenrwot2027replication,
+  author    = {Ogenrwot, Daniel and Kim, Woojoong and Businge, John},
+  title     = {Replication Package for ``Beyond {SDK} Upgrades: Migration Responses and Protocol Support in the {MCP} Ecosystem''},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.0.0},
+  doi       = {10.5281/zenodo.25730700},
+  url       = {https://doi.org/10.5281/zenodo.25730700}
+}
+```
+
+`CITATION.cff` and `.zenodo.json` hold the citation metadata. The code (everything outside `data/`
 and `results/`) is released under the MIT License (`LICENSE`); the data
 (`data/` and `results/`) under Creative Commons Attribution 4.0 International
 (`data/LICENSE`). Commit messages, issue excerpts and repository names remain

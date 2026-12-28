@@ -22,6 +22,7 @@ authors:
   - given-names: John
     family-names: Businge
     affiliation: University of Nevada, Las Vegas
+doi: 10.5281/zenodo.25730700
 repository-code: https://github.com/unlv-evol/MCPMigrations
 version: 1.0.0
 date-released: 2026-12-28
