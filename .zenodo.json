@@ -1,0 +1,29 @@
+{
+  "upload_type": "software",
+  "title": "Replication Package for \"Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem\"",
+  "description": "<p>Replication package for the paper <em>Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem</em>, accepted at the IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER 2027).</p><p>The package contains the mining pipeline, data and scripts for a study of how GitHub projects that use the Model Context Protocol (MCP) responded to the 2026-07-28 protocol revision, which shipped with v2 of the official Python and TypeScript SDKs. It includes signal commits mined from 32,939 repositories, application-level scans of 4,577 v2 repositories, LLM-assisted and human-verified labeling rounds with the codebook and prompts, coded developer text, and one script (<code>scripts/reproduce.sh</code>) that regenerates every statistic and figure in the paper offline and checks them against the expected outputs.</p><p>See README.md for instructions. Code is released under the MIT License; data (<code>data/</code> and <code>results/</code>) under CC BY 4.0.</p>",
+  "creators": [
+    {"name": "Ogenrwot, Daniel", "affiliation": "University of Nevada, Las Vegas"},
+    {"name": "Kim, Woojoong", "affiliation": "University of Nevada, Las Vegas"},
+    {"name": "Businge, John", "affiliation": "University of Nevada, Las Vegas"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Model Context Protocol",
+    "API migration",
+    "breaking changes",
+    "dependency updates",
+    "software evolution",
+    "mining software repositories",
+    "replication package"
+  ],
+  "notes": "Code under the MIT License (LICENSE); data in data/ and results/ under Creative Commons Attribution 4.0 International (data/LICENSE).",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/unlv-evol/MCPMigrations",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

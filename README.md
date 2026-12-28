@@ -1,4 +1,4 @@
-# MCP Migrations: Replication Package
+# Replication Package for "Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem"
 
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Code: MIT](https://img.shields.io/badge/code-MIT-green)
@@ -22,7 +22,7 @@ released data by one script, and checked against the expected outputs.
 
 ## Contents
 
-- [MCP Migrations: Replication Package](#mcp-migrations-replication-package)
+- [Replication Package for "Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem"](#replication-package-for-beyond-sdk-upgrades-migration-responses-and-protocol-support-in-the-mcp-ecosystem)
   - [Contents](#contents)
   - [Quick start for reviewers](#quick-start-for-reviewers)
   - [What the package contains](#what-the-package-contains)
@@ -198,7 +198,24 @@ python scripts/verify.py   # compare results/ with results/expected/
 
 ## Citing and license
 
-`CITATION.cff` has the citation metadata. The code (everything outside `data/`
+This package accompanies the paper:
+
+> Daniel Ogenrwot, Woojoong Kim and John Businge. *Beyond SDK Upgrades:
+> Migration Responses and Protocol Support in the MCP Ecosystem.* In
+> Proceedings of the IEEE International Conference on Software Analysis,
+> Evolution and Reengineering (SANER), 2027.
+
+```bibtex
+@inproceedings{ogenrwot2027beyond,
+  author    = {Ogenrwot, Daniel and Kim, Woojoong and Businge, John},
+  title     = {Beyond {SDK} Upgrades: Migration Responses and Protocol Support in the {MCP} Ecosystem},
+  booktitle = {Proceedings of the IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)},
+  year      = {2027}
+}
+```
+
+`CITATION.cff` and `.zenodo.json` hold the citation metadata for the package
+itself, which is archived on Zenodo. The code (everything outside `data/`
 and `results/`) is released under the MIT License (`LICENSE`); the data
 (`data/` and `results/`) under Creative Commons Attribution 4.0 International
 (`data/LICENSE`). Commit messages, issue excerpts and repository names remain

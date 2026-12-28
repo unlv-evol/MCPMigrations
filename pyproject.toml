@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mcp-migration-dataset"
-version = "0.1.0"
+version = "1.0.0"
 description = "Mining MCP server migrations across SDK majors and protocol revisions on GitHub."
 readme = "README.md"
 license = "MIT"

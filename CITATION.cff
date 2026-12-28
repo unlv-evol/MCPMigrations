@@ -1,16 +1,30 @@
-# Anonymised for now.
 cff-version: 1.2.0
 message: >-
-  If you use this software or data, please cite it using these metadata.
+  If you use this software or data, please cite both the replication package
+  and the paper (see preferred-citation).
 type: software
 title: >-
-  MCP migrations: Model Context Protocol projects across a breaking protocol revision
+  Replication Package for "Beyond SDK Upgrades: Migration Responses and
+  Protocol Support in the MCP Ecosystem"
 abstract: >-
-  Pipeline and data for a study of MCP (Model Context Protocol servers on GitHub responding to the 2026-07-28 protocol revision and the v2 SDKs: migration episodes mined from 32,939 repositories, LLM-assisted and human-verified labeling samples, coded developer text, and scripts that regenerate every statistic and figure.
+  Pipeline and data for a study of how GitHub projects that use the Model
+  Context Protocol (MCP) responded to the 2026-07-28 protocol revision and the
+  v2 SDKs: migration episodes mined from 32,939 repositories, LLM-assisted and
+  human-verified labeling samples, coded developer text, and scripts that
+  regenerate every statistic and figure reported in the paper.
 authors:
-  - name: Anonymous authors
-version: 0.1.0
-date-released: 2026-10-10
+  - given-names: Daniel
+    family-names: Ogenrwot
+    affiliation: University of Nevada, Las Vegas
+  - given-names: Woojoong
+    family-names: Kim
+    affiliation: University of Nevada, Las Vegas
+  - given-names: John
+    family-names: Businge
+    affiliation: University of Nevada, Las Vegas
+repository-code: https://github.com/unlv-evol/MCPMigrations
+version: 1.0.0
+date-released: 2026-12-28
 license:
   - MIT
   - CC-BY-4.0
@@ -18,5 +32,29 @@ keywords:
   - Model Context Protocol
   - API migration
   - breaking changes
+  - dependency updates
   - software evolution
   - mining software repositories
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP
+    Ecosystem
+  authors:
+    - given-names: Daniel
+      family-names: Ogenrwot
+      affiliation: University of Nevada, Las Vegas
+    - given-names: Woojoong
+      family-names: Kim
+      affiliation: University of Nevada, Las Vegas
+    - given-names: John
+      family-names: Businge
+      affiliation: University of Nevada, Las Vegas
+  collection-title: >-
+    2027 IEEE International Conference on Software Analysis, Evolution and
+    Reengineering (SANER)
+  conference:
+    name: IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER 2027)
+  publisher:
+    name: IEEE
+  year: 2027
